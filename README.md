@@ -23,7 +23,6 @@ It was completed by a team of 5 over a 4-week timeline.
 | Rows | 9,800 orders |
 | Columns | 18 |
 | Period | 2015 – 2018 |
-| Measure | **Sales only** (the dataset has no Profit column) |
 
 **Columns:** Row ID, Order ID, Order Date, Ship Date, Ship Mode, Customer ID, Customer Name, Segment, Country, City, State, Postal Code, Region, Product ID, Category, Sub-Category, Product Name, Sales.
 
