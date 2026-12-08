@@ -150,11 +150,11 @@ The report answers 10–15 business questions grouped around:
 Team of 5, DEPI Junior Data Analysis track.
 
 | Name | Role |
-|Seif El-Den Walid |Team Leader|
-| Ebraam Tharwat |Visualizer|
-| Abdelrahman Alaa | Data Entry|
-| Adham Marwan | Data Cleanser|
-| Mohamed Ashraf | Filtering|
+|Seif El-Den Walid |Team Leader |
+| Ebraam Tharwat |Visualizer |
+| Abdelrahman Alaa | Data Entry |
+| Adham Marwan | Data Cleanser |
+| Mohamed Ashraf | Filtering |
 
 ## Acknowledgements
 
