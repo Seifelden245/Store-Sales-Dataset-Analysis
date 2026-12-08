@@ -6,10 +6,7 @@
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-Dimension%20Tables-orange)
-![Python](https://img.shields.io/badge/Python-Visuals-3776AB?logo=python&logoColor=white)
 ![Rows](https://img.shields.io/badge/Rows-9%2C800-blue)
-![Period](https://img.shields.io/badge/Period-2015--2018-green)
-
 ---
 
 ## Overview
