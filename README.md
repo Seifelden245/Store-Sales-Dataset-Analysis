@@ -1,162 +1,96 @@
-# Store Sales Analysis: From Raw CSV to Dashboard
+# Store Sales Dataset Analysis
 
-> Clean, model, visualise and present what drives sales.
+> DEPI – Digital Egypt Pioneers Initiative | Track: Junior Data Analysis
 
-**Digital Egypt Pioneers Initiative (DEPI) · Track: Junior Data Analysis**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-Dimension%20Tables-orange)
-![Rows](https://img.shields.io/badge/Rows-9%2C800-blue)
 ---
 
-## Overview
+## Project Name
 
-This project takes a raw store sales CSV (9,800 orders, 2015–2018) and turns it into an interactive Power BI report. The data was cleaned and organized, remodeled into a **star schema** with dimension tables, and then used to build a **12-page Power BI report** that explains what drives sales across products, regions, time, customers and shipping.
+---
 
-It was completed by a team of 5 over a 4-week timeline.
+**Store Sales Dataset Analysis (Power BI)**
 
-## Dataset
+## Google Drive Link: https://drive.google.com/drive/folders/1lCxztFM5rVWEiBWaTa9evgov8YUC_9KG?usp=drive_link
+---
 
-| Item | Detail |
-|---|---|
-| File | `Superstore_Sales_Dataset.csv` |
-| Rows | 9,800 orders |
-| Columns | 18 |
-| Period | 2015 – 2018 |
+## Project Idea
 
-**Columns:** Row ID, Order ID, Order Date, Ship Date, Ship Mode, Customer ID, Customer Name, Segment, Country, City, State, Postal Code, Region, Product ID, Category, Sub-Category, Product Name, Sales.
+This project (Project Idea 1 from the *Junior Data Analyst Project Ideas* list) analyzes retail sales data from the Superstore dataset to understand sales and profit performance and turn it into decisions-ready insights.
 
-> Because there is no Profit or cost data, all analysis is based on **Sales** (revenue), not profitability.
+The workflow covers:
 
-## Workflow
+1. **Data cleaning & preparation** – handling missing values, duplicates, data types and inconsistent formats.
+2. **Data modeling** – a star schema with dimension tables (built with SQL) around a central sales fact table.
+3. **Analysis** – answering business questions about sales, profit, products, customers, regions and time trends.
+4. **Visualization** – an interactive Power BI dashboard (12 report pages) plus extra visuals built with Python.
+5. **Reporting** – a final report and presentation summarizing findings and recommendations.
 
-```
-Raw CSV  →  Clean  →  Model (Star Schema)  →  Dashboard  →  Visuals  →  Insights
-```
+**Tools:** Power BI, SQL, Python
 
-### 1. Data
-Loaded the raw CSV and profiled it: row counts, data types, missing values and duplicates.
+---
 
-### 2. Clean
-Cleaning was done in Power Query and documented in the preprocessing document.
+## Team Members
 
-- **Dates:** fixed Order Date and Ship Date, which used a UK (day/month/year) locale, so they were parsed correctly.
-- **Postal codes:** handled the 11 rows with missing postal codes.
-- **Customer names:** ensured one consistent name per Customer ID.
-- Standardized data types and organized columns for modeling.
+| # | Name | Role |
+|---|------|------|
+| 1 | Seif El-Den Walid | _Leader/Cleaning_ |
+| 2 | _Ebraam Tharwat_ | _Visualizer_ |
+| 3 | _Adham Marzouk_ | _Modeling_ |
+| 4 | _Abdelrahman Alaa_ | _Measurements_ |
+| 5 | _Mohamed Ashraf_ | _Reviewer_ |
 
-### 3. Model (Star Schema)
-Dimension tables were built with SQL and loaded into Power BI alongside a central fact table.
+---
 
-```
-              Dim_Customer
-                   │
- Dim_Product ──  Fact_Sales  ── Dim_Location
-                   │
-          Dim_Date / Dim_Ship
-```
+## Work Plan
 
-| Table | Type | Purpose |
-|---|---|---|
-| `Fact_Sales` | Fact | One row per order line, with Sales and keys to each dimension |
-| `Dim_Customer` | Dimension | Customer ID, name, segment |
-| `Dim_Product` | Dimension | Product ID, name, category, sub-category |
-| `Dim_Location` | Dimension | Country, region, state, city, postal code |
-| `Dim_Date` | Dimension | Calendar table for time intelligence |
-| `Dim_Ship` | Dimension | Ship mode |
+| Week | Focus | Output |
+|------|-------|--------|
+| **Week 1** | Understand the dataset, define business questions, clean the data | Cleaned dataset, list of analysis questions |
+| **Week 2** | Build the data model (star schema), create dimension tables in SQL | Dimension & fact tables, data model in Power BI |
+| **Week 3** | Build DAX measures, dashboard pages, and Python visuals | Power BI dashboard (12 pages), Python charts |
+| **Week 4** | Review, insights & recommendations, final report and presentation | Final report, presentation slides |
 
-<!-- Adjust the table names above to match your actual model in The_Finale.pbix -->
+---
 
-Relationships are one-to-many from each dimension to the fact table, which keeps filtering simple and the model fast.
+## Roles & Responsibilities
 
-### 4. Dashboard
-Built in Power BI using **DAX measures** and slicers across **12 report pages**.
+| Role | Responsibilities |
+|------|------------------|
+| **Team Lead / Project Coordinator** | Tracks the plan and deadlines, coordinates the team, prepares the final delivery |
+| **Data Cleaning Specialist** | Cleans and validates the raw data, documents cleaning steps |
+| **SQL / Data Modeling Developer** | Creates the dimension tables and the star schema |
+| **Power BI Developer** | Builds the report pages, DAX measures, filters and interactivity |
+| **Python / Reporting Analyst** | Creates Python visuals, writes insights, and prepares the report and presentation |
 
-<!-- Optional: list your pages here -->
-| # | Page | What it shows |
-|---|---|---|
-| 1 | Overview | Headline KPIs and sales trend |
-| 2–12 | … | … |
+> Adjust the roles above to match the actual assignment of each team member.
 
-### 5. Visuals
-Python charts were used for visuals that go beyond what Power BI offers out of the box, and fed into the report.
+---
 
-### 6. Insights
-The report answers 10–15 business questions grouped around:
+## KPIs
 
-- **Products and regions:** which categories, sub-categories and regions drive sales
-- **Sales trends:** performance over time (yearly, monthly, seasonal)
-- **Customers:** segments and top customers
-- **Shipping:** ship mode usage and delivery patterns
+| KPI | Description |
+|-----|-------------|
+| **Total Sales** | Sum of all sales revenue |
+| **Total Profit** | Sum of profit across all orders |
+| **Profit Margin %** | Total Profit ÷ Total Sales |
+| **Number of Orders** | Count of distinct orders |
+| **Quantity Sold** | Total units sold |
+| **Sales & Profit by Category / Region / Segment** | Performance breakdown by product category, region and customer segment |
 
-## Tech Stack
+---
 
-| Tool | Used for |
-|---|---|
-| Power BI | Report and dashboard |
-| Power Query | Data cleaning and transformation |
-| DAX | Measures and calculations |
-| SQL | Dimension tables for the star schema |
-| Python | Extra charts and visuals |
-| CSV | Source data |
+## Instructor
 
-## Timeline
+**_[Instructor name]_**
 
-| Week | Focus |
-|---|---|
-| 1 | Clean the data and document it |
-| 2 | Define 10–15 analysis questions |
-| 3 | Build the dashboard |
-| 4 | Final report and presentation |
+_Engineer Muhammed Kharboush_
+---
 
-## Project Outcomes
+## Project Files
 
-- [x] Clean dataset
-- [x] Preprocessing document
-- [x] Question list
-- [x] Dashboard (12 pages)
-- [x] Final report
-- [x] Presentation
-
-## Repository Structure
-
-```
-├── data/
-│   ├── Superstore_Sales_Dataset.csv     # raw data
-│   └── cleaned/                         # cleaned dataset
-├── sql/                                 # dimension table scripts
-├── python/                              # chart scripts
-├── powerbi/
-│   └── The_Finale.pbix                  # Power BI report
-├── docs/                                # preprocessing doc, report, slides
-└── README.md
-```
-
-<!-- Update folders to match your repo -->
-
-## How to Use
-
-1. Clone or download this repository.
-2. Open `powerbi/The_Finale.pbix` in **Power BI Desktop**.
-3. If prompted, update the data source path under **Transform data → Data source settings**.
-4. Use the slicers to filter by region, category, segment, year and more.
-
-## Team
-
-Team of 5, DEPI Junior Data Analysis track.
-
-| Name | Role |
-
-|Seif El-Den Walid |Team Leader |
-
-| Ebraam Tharwat |Visualizer |
-
-| Abdelrahman Alaa | Data Entry |
-
-| Adham Marwan | Data Cleanser |
-
-| Mohamed Ashraf | Filtering |
-
-## Acknowledgements
-
-Thanks to the **Digital Egypt Pioneers Initiative (DEPI)** for the program and project brief.
+| File | Description |
+| `Superstore_Sales_Dataset.csv` | Main dataset used for the analysis |
+| `supply_chain_data.csv` | Supporting supply chain dataset |
+| `The_Finale.pbix` | Power BI report (star schema, 12 report pages) |
+| `project.sql` | SQL scripts for the dimension tables |
+| `project.ipynb` | Python Cleaning for Data |
