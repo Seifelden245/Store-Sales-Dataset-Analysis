@@ -91,5 +91,4 @@ _Engineer Muhammed Kharboush_
 | `Superstore_Sales_Dataset.csv` | Main dataset used for the analysis |
 | `supply_chain_data.csv` | Supporting supply chain dataset |
 | `The_Finale.pbix` | Power BI report (star schema, 12 report pages) |
-| `project.sql` | SQL scripts for the dimension tables |
 | `project.ipynb` | Python Cleaning for Data |
