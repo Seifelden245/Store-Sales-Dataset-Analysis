@@ -5,9 +5,8 @@
 ---
 
 ## Project Name
-**Store Sales Dataset Analysis (Power BI)**
----
 
+**Store Sales Dataset Analysis (Power BI)**
 
 
 ## Google Drive Link: https://drive.google.com/drive/folders/1lCxztFM5rVWEiBWaTa9evgov8YUC_9KG?usp=drive_link
